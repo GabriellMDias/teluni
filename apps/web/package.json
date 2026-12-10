@@ -19,7 +19,7 @@
     "@tanstack/react-query": "5.103.2",
     "@tanstack/react-router": "1.170.39",
     "@tanstack/react-table": "9.3.1",
-    "@tanstack/react-virtual": "3.14.21",
+    "@tanstack/react-virtual": "3.14.34",
     "@teluni/sdk": "workspace:*",
     "jspdf": "4.2.1",
     "jspdf-autotable": "5.0.8",
