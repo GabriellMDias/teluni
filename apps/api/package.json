@@ -34,7 +34,7 @@
     "@prisma/client": "7.10.0",
     "@prisma/instrumentation": "7.10.0",
     "fast-xml-parser": "5.12.1",
-    "fastify": "5.12.6",
+    "fastify": "5.12.9",
     "geo-tz": "8.1.11",
     "jose": "6.2.12",
     "nodemailer": "10.1.4",
